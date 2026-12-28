@@ -1,7 +1,7 @@
 # Quizzes and Lab Submissions
 
-**Student ID:** 6705142024 
-**Name:** PYAE PHYO PAING
+**Student ID:** 6705142024\
+**Name:** PYAE PHYO PAING\
 **Course:** 192-442 Server Operating System
 
 ## Submissions
