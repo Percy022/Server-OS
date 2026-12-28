@@ -8,7 +8,7 @@
 
 | Lab | Topic | Status | File |
 |-----|-------|--------|------|
-| 1 | Ubuntu Server Basics | **Resubmission** | [Open PDF](lab1_resubmission_6705142024.pdf) |
-| 11 | Cron | Submission | [Open PDF](Lab11_cron_6705142024.pdf) |
-| 12 | systemd | **Resubmission** | [Open PDF](Lab12_systemmd_6705142024.pdf) |
-| 13 | NFS | Submission | [Open PDF](Lab13_NFS_6705142024.pdf) |
+| 1 | Ubuntu Server Basics | **Resubmission** | [Open PDF](quizzes/lab1_resubmission_6705142024.pdf) |
+| 11 | Cron | Submission | [Open PDF](quizzes/Lab11_cron_6705142024.pdf) |
+| 12 | systemd | **Resubmission** | [Open PDF](quizzes/Lab12_systemmd_6705142024.pdf) |
+| 13 | NFS | Submission | [Open PDF](quizzes/Lab13_NFS_6705142024.pdf) |
